@@ -1,0 +1,197 @@
+{
+  "onb": {
+    "homepage": {
+      "title": "Bienvenue sur l'espace de création de votre boutique",
+      "shopInfos": {
+        "title": "Informations sur votre boutique",
+        "domainName": "NOM DE DOMAINE : ",
+        "changeDomainName": "Changer mon nom de domaine",
+        "subscription": "ABONNEMENT : ",
+        "manageSubscription": "Gérer mon abonnement",
+        "endSubscriptionOn": "Fin de la période d’essai le {trialEndDate}",
+        "nextBilling": "Fin et renouvellement de l'abonnement le {nextBilling}"
+      },
+      "help": {
+        "title": "Besoin d’aide ?",
+        "description": "Une question, un doute sur une fonctionnalité ? Consultez la documentation de notre",
+        "help-center": "Centre d'aide.",
+        "button": "Accéder à la documentation",
+        "url": "https://help-center.prestashop.com/hc/fr?utm_source=back-office&utm_medium=home"
+      },
+      "setupGuide": {
+        "title": "Commencez à vendre en {remainingSteps} étapes | Commencez à vendre en {remainingSteps} étape | Commencez à vendre en {remainingSteps} étapes",
+        "title_done": "Félicitations !",
+        "description": "Vous êtes impatient. On comprend, nous aussi. Mais avant de commencer à vendre, il faut préparer votre boutique. Suivez les étapes de la liste à votre rythme pour préparer le lancement.",
+        "description_done": "Vous avez complété toutes les tâches de la liste, vous pouvez désormais vendre vos produits en ligne.",
+        "exploreButton": "Explorer le back office",
+        "progression": "{completedSteps}/{totalSteps} tâches complétées",
+        "modal": {
+          "title": "Fermer définitivement le guide ?",
+          "description": "Si vous préférez, vous pouvez continuer sans le guide et le fermer. Cette action est définitive.",
+          "mainButton": "Fermer définitivement le guide",
+          "cancelButton": "Annuler"
+        },
+        "domain": {
+          "title": "Personnalisez votre nom de domaine",
+          "description": "Personnalisez votre nom de domaine pour améliorer le classement de votre boutique dans les moteurs de recherche",
+          "documentation": {
+            "cta": "Voir la documentation",
+            "href": "https://help-center.prestashop.com/hc/fr/articles/11530021421714-Changer-le-nom-de-domaine"
+          },
+          "button": {
+            "skip": "Sauter cette étape",
+            "cta": "Personnalisez votre nom de domaine"
+          }
+        },
+        "account": {
+          "title": "Associez votre boutique à un compte PrestaShop",
+          "documentation": {
+            "cta": "Voir la documentation",
+            "href": "https://help-center.prestashop.com/hc/fr/articles/13394091309074-Associez-une-boutique-%C3%A0-votre-compte-PrestaShop"
+          }
+        },
+        "product": {
+          "title": "Ajouter votre premier produit",
+          "description": "Élargissez votre catalogue avec votre tout premier produit",
+          "documentation": {
+            "cta": "Voir la documentation",
+            "href": "https://help-center.prestashop.com/hc/fr/articles/11637213915666-Ajouter-un-nouveau-produit"
+          },
+          "button": {
+            "cta": "Ajouter un produit"
+          }
+        },
+        "payment": {
+          "title": "Configurez vos options de paiement",
+          "description": "Améliorez l'expérience d'achat de vos clients en proposant plusieurs options de paiement sur votre boutique",
+          "documentation": {
+            "cta": "Voir la documentation",
+            "href": "https://help-center.prestashop.com/hc/fr/articles/11640755605778-Configurer-les-moyens-de-paiement"
+          },
+          "button": {
+            "cta": "Configurez vos options de paiement"
+          }
+        },
+        "shipping": {
+          "title": "Configurez vos options de livraison",
+          "description": "Configurez les options de livraison pour envoyer vos expéditions",
+          "documentation": {
+            "cta": "Voir la documentation",
+            "href": "https://help-center.prestashop.com/hc/fr/articles/11615624974994-Configurer-les-modes-de-livraison"
+          },
+          "button": {
+            "skip": "Sauter cette étape",
+            "cta": "Configurez vos options de livraison"
+          }
+        },
+        "legal": {
+          "title": "Répondez à vos obligations légales",
+          "description": "Assurez-vous que votre magasin est conforme aux exigences légales avant de commencer à vendre",
+          "documentation": {
+            "cta": "Voir la documentation",
+            "href": "https://help-center.prestashop.com/hc/fr/articles/11644037761042-R%C3%A9pondre-aux-obligations-l%C3%A9gales"
+          },
+          "button": {
+            "cta": "Répondez à vos obligations légales"
+          }
+        },
+        "logo": {
+          "title": "Personnaliser l'apparence de ma boutique",
+          "subtitle": "Ajouter un logo",
+          "description": "Ajouter des logos pour votre boutique (En-tête, E-mails, Facture, et Favicon)",
+          "documentation": {
+            "cta": "Voir la documentation",
+            "href": "https://help-center.prestashop.com/hc/fr/articles/115000595592-Logos-et-favicon"
+          },
+          "button": {
+            "cta": "Ajouter un logo"
+          }
+        },
+        "psxdesign": {
+          "subtitle": "Sélectionnez et personnalisez votre thème",
+          "description": "Choisissez et personnalisez un thème qui définit l'apparence de votre boutique",
+          "documentation": {
+            "cta": "Voir la documentation",
+            "href": "https://help-center.prestashop.com/hc/fr/articles/11663976521490-Choisir-et-configurer-un-th%C3%A8me"
+          },
+          "button": {
+            "cta": "Sélectionnez et personnalisez votre thème"
+          }
+        }
+      },
+      "minimizedSetupGuide": {
+        "title": "Commencez à vendre en {remainingSteps} étapes | Commencez à vendre en {remainingSteps} étape | Commencez à vendre en {remainingSteps} étapes",
+        "progression": "{completedSteps}/{totalSteps} tâches",
+        "congratulations": {
+          "title": "Félicitations !",
+          "content": "Vous avez terminé la configuration de votre boutique !"
+        }
+      },
+      "workshop": {
+        "title": "Participez à nos ateliers",
+        "subtitle": "1h - Toutes les semaines",
+        "description": "Profitez de toutes les semaines de nos ateliers en ligne pour aborder plusieurs thématiques sur la configuration du back-office",
+        "button": "Découvrir les ateliers disponibles"
+      },
+      "contact-us": {
+        "title": "Besoin d'assistance?",
+        "description": "N'hésitez pas à contacter notre équipe de support",
+        "button": "Contactez-nous",
+        "url": "https://care-center.prestashop.com/fr/nous-contacter"
+      },
+      "update-modal": {
+        "update-running": "Mise à jour en cours",
+        "update-required": "Mise à jour nécessaire pour {moduleName}",
+        "please-wait": "Veuillez patienter pendant la mise à jour du module&nbsp;<span class=\"font-bold\">{moduleName}</span>",
+        "module-needs-update": "Le module <span class=\"font-bold\">{moduleName}</span> nécessite d'être mise à jour afin de garantir le bon fonctionnement de votre boutique",
+        "update-module-btn": "Mettre à jour <span class=\"font-bold\">{moduleName}",
+        "update-success": "Mise à jour du module {moduleName} réussie",
+        "update-error": "Le module {moduleName} n'a pas pu être mis à jour",
+        "error-occured": "Une erreur est survenue pendant la mise à jour du module.",
+        "refresh": "Recharger la page"
+      },
+      "care-offers": {
+        "title": "L’AIDE QU’IL VOUS FAUT QUAND IL FAUT",
+        "description": "Concentrez-vous sur votre activité. Laissez-nous nous occuper des aspects techniques.",
+        "button": "Découvrir les offres",
+        "link": "https://addons.prestashop.com/fr/388-support",
+        "bloc-1": {
+          "title": "Ticket de Diagnostic PrestaShop",
+          "description": "Profitez d'un diagnostic complet de votre site avec l'aide des experts PrestaShop !",
+          "price": "100€",
+          "button": "Découvrir",
+          "link": "https://addons.prestashop.com/fr/support-technique/88366-ticket-de-diagnostic-prestashop.html"
+        },
+        "bloc-2": {
+          "title": "Aide au démarrage rapide",
+          "description": "Vous avez téléchargé le logiciel PrestaShop et avez besoin d’aide pour installer rapidement votre boutique en ligne sur votre serveur ?",
+          "price": "50€",
+          "button": "Découvrir",
+          "link": "https://addons.prestashop.com/fr/pack-de-demarrage/48766-aide-au-demarrage-rapide.html"
+        },
+        "bloc-3": {
+          "title": "Pack sécurité",
+          "description": "Afin de répondre à la problématique des failles de sécurité de PrestaShop, nous proposons un Pack Sécurité composé d'une analyse et d’éventuelles actions de sécurisation associées.",
+          "price": "900€",
+          "button": "Découvrir",
+          "link": "https://addons.prestashop.com/fr/support/90198-pack-securite.html"
+        },
+        "bloc-4": {
+          "title": "Pack SEO",
+          "description": "Nos experts identifient et analysent les erreurs d'explorations rencontrées par le Google Bot grâce à l'interface Google Search ConsoleSuite à l'analyse ils vous livrent les axes d’améliorations techniques à mettre en œuvre pour le référencement et effectuent les actions correctives.",
+          "price": "550€",
+          "button": "Découvrir",
+          "link": "https://addons.prestashop.com/fr/support/90202-pack-seo.html"
+        }
+      },
+      "psAcademy": {
+        "button": "Découvrir",
+        "header": {
+          "title": "Formations et Tutos",
+          "seeAll": "Tout voir",
+          "pages": "Pages {first} sur {second}"
+        }
+      }
+    }
+  }
+}
